@@ -1,0 +1,73 @@
+[
+  {
+    "name": "PSO-ANN Concrete Strength Prediction",
+    "url": "https://github.com/VishwasMore/pso-ann-concrete-strength-prediction",
+    "technologies": [
+      "Machine Learning",
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "DeepSeek Company Reputation Analysis",
+    "url": "https://github.com/VishwasMore/deepseek-company-reputation-analysis",
+    "technologies": [
+      "NLP",
+      "Data Analytics"
+    ]
+  },
+  {
+    "name": "Amazon Review Rating Prediction",
+    "url": "https://github.com/VishwasMore/amazon-review-rating-prediction-nlp",
+    "technologies": [
+      "NLP",
+      "Machine Learning",
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "Kidney Ultrasound Image Classification Using CNNs",
+    "url": "https://github.com/elgazar24/f21dl-2026-27-PG-group-13",
+    "technologies": [
+      "Computer Vision",
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "Dog Breed Detection",
+    "url": "https://github.com/VishwasMore/Dog-Breed-Detection",
+    "technologies": [
+      "Computer Vision",
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "Health App",
+    "url": "https://github.com/VishwasMore/Health-App",
+    "technologies": [
+      "Application Development"
+    ]
+  },
+  {
+    "name": "Food Vision",
+    "url": "https://github.com/VishwasMore/Food-Vision-Project",
+    "technologies": [
+      "Computer Vision",
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "Face Detection",
+    "url": "https://github.com/VishwasMore/face-detection",
+    "technologies": [
+      "Computer Vision"
+    ]
+  },
+  {
+    "name": "HR Data Analysis & Prediction",
+    "url": "https://github.com/VishwasMore/HR-Data-Analysis-and-Prediction/blob/master/HR-Analysis-Prediction-Visualization.ipynb",
+    "technologies": [
+      "Machine Learning",
+      "Data Analytics"
+    ]
+  }
+]
